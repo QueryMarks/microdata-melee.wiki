@@ -1,4 +1,6 @@
-WELCOME TO THE WIKI FOR THIS PROJECT!!
+## HOME PAGE
+
+Welcome to this project's wiki and dev log!
 
 ![A sprite in the game's style of Query, the lead (and currently only) developer.](https://i.imgur.com/lnHiAGQ.png)
 
