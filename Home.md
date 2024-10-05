@@ -1,5 +1,6 @@
 WELCOME TO THE WIKI FOR THIS PROJECT!!
-![A sprite in the game's style of Query, the lead (and currently only) developer.](https://i.imgur.com/8daUX9v.png)
+
+![A sprite in the game's style of Query, the lead (and currently only) developer.](https://i.imgur.com/lnHiAGQ.png)
 
 This game still doesn't have a proper name, but some working ones are:
 
