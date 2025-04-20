@@ -1,4 +1,4 @@
-It has been a long time since I've posted a little wiki post, so today we're going to talk about one of my favorite visual techniques: sprite billboarding!
+It has been a long time since I've posted a little wiki post, so today we're going to talk about one of my favorite visual techniques that is technically (for now...?) unrelated to the fighting game repository on which it is posted: sprite billboarding!
 
 Sprites are 2D images used in video games that get displayed to the player. Unlike a texture, which gets displayed on a surface, a sprite usually just gets displayed on its own. 
 
