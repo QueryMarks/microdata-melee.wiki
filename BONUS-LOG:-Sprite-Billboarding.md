@@ -28,4 +28,10 @@ In other cases, though, the billboarded sprites could create more convincing sph
 
 ![King Bob-Omb, from Mario 64, walks towards the camera. His character model is made up of many billboarded sprites.](https://hub.jmonkeyengine.org/uploads/default/original/4X/b/b/7/bb7f1df571a3e8789584c4b958d648eea8b83ec8.gif)
 
-Even in recent times, billboarded sprites have a lot of utility. A recent adventure game _Ena: _
+Even in recent times, billboarded sprites have a lot of utility. A recent adventure game _ENA: Dream BBQ_ has a mix of 2D and 3D animated characters. The characters animated in 2D use billboarded sprites in dialogue cutscenes and while navigating the map.
+
+![Ena, the main character of the game, looking at the camera during a cutscene.](https://i.redd.it/20aaf2kwexse1.gif)
+
+I've had some experience with billboarded sprites myself! I've made some before for a _Doom_ full conversion mod, _Mega Man 8-Bit Deathmatch_:
+
+![rain woman spin](https://github.com/user-attachments/assets/167811b9-d55a-4da7-81da-3ac6ff68e15f)
