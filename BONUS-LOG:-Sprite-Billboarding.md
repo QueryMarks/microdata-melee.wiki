@@ -22,7 +22,7 @@ In a lot of games, like _Doom_, sprites also have sets of rotations manually dra
 
 Some other games, like _Super Mario 64_, mix billboarded sprites with 3D models. This can be somewhat disorienting in corner cases, such as how billboarded sprites might clip through objects based on the camera.
 
-![A gif of a Super Mario 64 tree passing through Mario due to sprite billboarding.](https://64.media.tumblr.com/1994e760d34dfb60ba80ab077246d688/tumblr_p4q0cnEDdI1rrftcdo1_400.gifv)
+![A gif of a Super Mario 64 tree passing through Mario due to sprite billboarding.](https://64.media.tumblr.com/1994e760d34dfb60ba80ab077246d688/tumblr_p4q0cnEDdI1rrftcdo1_400.gif)
 
 In other cases, though, the billboarded sprites could create more convincing spheres than low-polygon models were able to at the time, and even combine limb-by-limb to create creatures! King Bob-Omb, shown below, is actually made up of multiple circle sprites.
 
