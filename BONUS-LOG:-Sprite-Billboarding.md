@@ -46,4 +46,4 @@ I hope people continue using billboarded sprites for a long time. They're a lot 
 
 Thanks a bunch for reading! Go play some games with outdated graphics for me!
 
-- Ethelyn
+\- Ethelyn
