@@ -35,3 +35,15 @@ Even in recent times, billboarded sprites have a lot of utility. A recent advent
 I've had some experience with billboarded sprites myself! I've made some before for a _Doom_ full conversion mod, _Mega Man 8-Bit Deathmatch_:
 
 ![rain woman spin](https://github.com/user-attachments/assets/167811b9-d55a-4da7-81da-3ac6ff68e15f)
+
+...and even included some in a VR project for a class last semester, featuring zombie enemies that'd attack the player.
+
+![zombie_walk](https://github.com/user-attachments/assets/86ac79de-5772-4de7-b896-daa580a0b604)
+
+Thankfully, it wasn't too disorienting!
+
+I hope people continue using billboarded sprites for a long time. They're a lot of fun to interact with, and pretty stylish, too! I'm glad that they're still going strong.
+
+Thanks a bunch for reading! Go play some games with outdated graphics for me!
+
+- Ethelyn
