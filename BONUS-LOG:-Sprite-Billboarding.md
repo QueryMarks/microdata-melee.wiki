@@ -12,4 +12,6 @@ Of course, with the advent of 3D gaming, models with textures create a more conv
 
 And it makes me sad you'd even think so!
 
-In early 3D games, it was actually a lot more manageable on the hardware to display 2D sprites in a 3D space than it was to render 3D models! Many games, like _Super Mario Kart_ or _Doom (1993)_
+In early 3D games, it was actually a lot more manageable on the hardware to display 2D sprites in a 3D space than it was to render 3D models! Many games, like _Super Mario Kart_ or _Doom (1993)_ wanted to display a lot of different objects on hardware that really couldn't handle it. These games used a technique called billboarding!
+
+Billboarding works in a pretty simple fashion: when a player is looking at a billboarded sprite, they either see the sprite displayed to always face the player, or the sprite simply acts like a 2D plane in the 3D environment. Sometimes it'll work as a combination of the two: in some versions of _Doom_, sprites would rotate around the Y-axis, but not otherwise. This would cause sprites to "flatten" when looked at from above.
